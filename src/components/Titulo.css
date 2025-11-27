@@ -1,0 +1,14 @@
+/* "." por que es una clase */
+.titulo-principal {
+    font-size: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.rojo {
+    color: brown;
+}
+
+.azul {
+    color: rgb(0, 0, 117);
+}
